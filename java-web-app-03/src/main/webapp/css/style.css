@@ -1,0 +1,10 @@
+body{
+	color:white;
+	background-color: red;
+	text-align: center;
+}
+
+body>h1{
+	color:green;
+	text-decoration: underline;
+}
